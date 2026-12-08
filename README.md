@@ -8,9 +8,11 @@ Software engineer. I build AI products end to end: models and pipelines in Pytho
 
 ### #Metrics
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MouzRamzann&theme=github_dark" alt="Profile details and contributions" width="100%" />
+
 <table>
   <tr>
-    <td width="50%"><img src="https://github-readme-stats.vercel.app/api?username=MouzRamzann&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark" alt="GitHub stats" /></td>
+    <td width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MouzRamzann&theme=github_dark" alt="GitHub stats" /></td>
     <td width="50%"><img src="https://streak-stats.demolab.com/?user=MouzRamzann&hide_border=true&theme=github-dark-blue" alt="Contribution streak" /></td>
   </tr>
 </table>
@@ -20,11 +22,10 @@ Software engineer. I build AI products end to end: models and pipelines in Pytho
   <br />
   <table>
     <tr>
-      <td width="50%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MouzRamzann&layout=compact&langs_count=8&hide_border=true&theme=github_dark" alt="Top languages" /></td>
-      <td width="50%"><img src="https://github-profile-trophy.vercel.app/?username=MouzRamzann&theme=darkhub&no-frame=true&no-bg=true&column=3&row=2&margin-w=8&margin-h=8" alt="Trophies" /></td>
+      <td width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MouzRamzann&theme=github_dark" alt="Top languages by repo" /></td>
+      <td width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MouzRamzann&theme=github_dark" alt="Top languages by commit" /></td>
     </tr>
   </table>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MouzRamzann&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" width="100%" />
 </details>
 
 ### #Projects
