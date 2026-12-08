@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Mouz
 
-<!--
-**MouzRamzann/MouzRamzann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer. I build AI products end to end:
+models and pipelines in Python, apps in TypeScript and React.
 
-Here are some ideas to get you started:
+**What I work on**
+- Virtual try-on (clothes and glasses) with 3D and computer vision
+- LLM apps: assistants, HR tools, chatbots
+- Developer tools, like Claudes: a terminal for running several Claude Code accounts side by side
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack**
+TypeScript, JavaScript, Python, React, Next.js, Node.js, FastAPI, Supabase, PostgreSQL
+
+**Featured:** [claudes](https://github.com/MouzRamzann/claudes)
